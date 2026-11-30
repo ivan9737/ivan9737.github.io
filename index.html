@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yifan Cai</title>
+<meta name="description" content="Yifan Cai — Ph.D. candidate in Economics (Minor in Computer Science), University of Wisconsin–Madison. Quantitative economics, econometrics, structural modeling and data analysis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fbfbfa;
+    --surface: #ffffff;
+    --text: #1d1f23;
+    --muted: #5b616b;
+    --line: #e4e5e8;
+    --accent: #9b1b30;      /* Wisconsin red, muted */
+    --accent-soft: #f6e9eb;
+    --chip: #f1f2f4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141518;
+      --surface: #1b1d21;
+      --text: #e8e9eb;
+      --muted: #a2a7b0;
+      --line: #2c2f35;
+      --accent: #e0697d;
+      --accent-soft: #2b1d21;
+      --chip: #24272c;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  main { max-width: 760px; margin: 0 auto; padding: 0 20px 64px; }
+
+  header.hero { padding: 64px 0 28px; border-bottom: 1px solid var(--line); }
+  .hero h1 {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: clamp(34px, 6vw, 44px); line-height: 1.1; margin: 0 0 8px;
+  }
+  .hero .role { color: var(--muted); margin: 0 0 22px; }
+  .hero .lead { margin: 0 0 18px; }
+  .hero .links { margin: 0; font-size: 15px; }
+  .hero .links span { color: var(--muted); margin: 0 6px; }
+
+  section { padding: 36px 0 0; }
+  h2 {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 24px; margin: 0 0 20px;
+  }
+  .paper { margin-bottom: 28px; }
+  .paper h3 { font-size: 17px; font-weight: 600; line-height: 1.45; margin: 0 0 4px; }
+  .paper h3 a { color: var(--text); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+  .paper h3 a:hover { color: var(--accent); text-decoration-color: var(--accent); }
+  .paper .authors { color: var(--muted); font-size: 15px; margin: 0 0 4px; }
+  .paper .note { color: var(--muted); font-size: 14px; margin: 0 0 6px; }
+  details summary { cursor: pointer; color: var(--accent); font-size: 14px; font-weight: 500; }
+  details p { font-size: 15px; margin: 8px 0 0; padding-left: 14px; border-left: 2px solid var(--line); }
+
+  footer { max-width: 760px; margin: 0 auto; padding: 24px 20px 40px; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+
+<main id="top">
+
+  <header class="hero">
+    <h1>Yifan Cai</h1>
+    <p class="role">Department of Economics<br>University of Wisconsin–Madison</p>
+    <p class="lead">
+      I’m a Ph.D. student in Economics at UW–Madison, with a minor in Computer Science.
+      Against the backdrop of growing uncertainty in global supply chains, I study how multinational
+      firms operate in emerging markets, and how developing countries design their trade,
+      environmental and financial policies.
+      I’ve also been getting into machine learning, and I’m currently helping on a project that uses
+      echo state networks for spatio-temporal forecasting.
+    </p>
+    <p class="links">
+      <a href="mailto:ycai88@wisc.edu">ycai88@wisc.edu</a>
+      <span>·</span>
+      <a href="https://github.com/ivan9737" target="_blank" rel="noopener">GitHub</a>
+    </p>
+  </header>
+
+  <section id="research">
+    <h2>Research</h2>
+
+    <article class="paper">
+      <h3><a href="files/Cai_JMP_Waste_Trade.pdf" target="_blank" rel="noopener">Waste Material Imports and the Production–Pollution Tradeoff: Evidence and Policy</a></h3>
+      <p class="authors">with Xiaoou Zhan and Luyi Zeng · Job Market Paper</p>
+      <details>
+        <summary>Abstract</summary>
+        <p>
+          Developing countries import waste as a cheap manufacturing input, trading production gains against
+          two externalities: the pollution generated in recycling, and the domestic scrap that imports displace
+          into disposal. Using a shift-share instrument built from tariff differentials between virgin and waste
+          materials, together with Chinese firm-level data for 2000–2013, we find that switching from all-virgin
+          to all-waste imported inputs substantially raises both pollution intensity and real output per employee.
+          We embed both externalities in a general equilibrium model and show that they call for two instruments:
+          emission taxes reduce both externalities at the cost of restricting local production, while waste tariffs
+          shift sourcing from imported to domestic waste, cutting disposal without that cost. Applying the optimal
+          combination of the two in China’s waste-intensive sectors would have raised welfare by 0.436% in 2004,
+          with gains rising thereafter, whereas a complete import ban in 2017 would have benefited only the plastic
+          sector and reduced welfare in all others.
+        </p>
+      </details>
+    </article>
+
+    <article class="paper">
+      <h3>Capital Controls and Firms’ Foreign Borrowing</h3>
+      <details>
+        <summary>Abstract</summary>
+        <p>
+          How do capital controls shape firms’ foreign borrowing during exchange-rate movements? Preliminary evidence
+          from Chinese firms’ bond issuance shows that larger firms’ foreign borrowing is less sensitive to
+          exchange-rate risk: they keep borrowing abroad even when the renminbi depreciates, while capital controls
+          give relatively more protection to smaller firms. I am building a heterogeneous-firm model to study how
+          these policies affect firms of different sizes.
+        </p>
+      </details>
+    </article>
+  </section>
+
+</main>
+
+<footer>Last updated November 2026</footer>
+
+</body>
+</html>
